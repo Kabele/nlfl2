@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="New Life Fellowship International digital library for sermons, worship, discipleship manuals, books, and ministry events."
+    />
+    <title>NLFI Digital Library | New Life Fellowship International</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="logo" aria-label="NLFI Home">
+          <span class="logo-mark" aria-hidden="true">✦</span>
+          <span>NLFI Library</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+          <a href="#top">Home</a>
+          <a href="#browse">Browse</a>
+          <a href="#ministers">Ministers</a>
+          <a href="#events">Events</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a class="btn btn-accent nav-cta" href="#browse">Explore Library</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <p class="eyebrow">New Life Fellowship International</p>
+            <h1>A Christ-centered media library for growth, worship, and mission.</h1>
+            <p>
+              Discover video teachings, audio sermons, discipleship manuals, books,
+              and conference updates from NLFI and partner ministers.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#browse">Browse Resources</a>
+              <a class="btn btn-secondary" href="#ministers">Explore Ministers</a>
+            </div>
+          </div>
+
+          <aside class="hero-highlight" aria-label="Featured banner">
+            <p class="highlight-label">Featured Collection</p>
+            <h2>Kingdom Leadership Teachings</h2>
+            <p>
+              A guided series for ministry leaders covering biblical leadership,
+              discipleship culture, and Spirit-led service.
+            </p>
+            <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer"
+              >Watch Series</a
+            >
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="featured">
+        <div class="container">
+          <div class="section-header">
+            <h2>Featured Resources</h2>
+            <p>Hand-picked teachings, worship sessions, and growth tools for this season.</p>
+          </div>
+          <div class="card-grid" id="featured-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="browse">
+        <div class="container">
+          <div class="section-header">
+            <h2>Browse by Category</h2>
+            <p>Filter resources by format and discover what you need quickly.</p>
+          </div>
+
+          <div
+            class="filter-controls"
+            role="tablist"
+            aria-label="Resource category filters"
+            id="category-filters"
+          ></div>
+
+          <div class="card-grid" id="resources-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section" id="ministers">
+        <div class="container">
+          <div class="section-header">
+            <h2>Browse by Minister</h2>
+            <p>Learn from seasoned voices within NLFI and trusted ministry partners.</p>
+          </div>
+
+          <div class="card-grid minister-grid" id="ministers-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="events">
+        <div class="container">
+          <div class="section-header">
+            <h2>Events & Announcements</h2>
+            <p>Stay informed on conferences, outreaches, and special ministry programs.</p>
+          </div>
+
+          <div class="card-grid" id="events-grid" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container about-grid">
+          <article>
+            <h2>About NLFI Digital Library</h2>
+            <p>
+              New Life Fellowship International (NLFI) is committed to equipping believers
+              with biblically grounded teachings and Spirit-led discipleship resources.
+              This platform serves as a central access point for sermons, worship, manuals,
+              and ministry publications.
+            </p>
+            <p>
+              Alongside NLFI content, the library features selected partner ministers whose
+              teachings align with our mission to raise mature disciples and healthy local
+              churches across communities and nations.
+            </p>
+          </article>
+
+          <aside class="about-card">
+            <h3>Mission Focus</h3>
+            <ul>
+              <li>Equip believers through sound doctrine and discipleship.</li>
+              <li>Strengthen worship, prayer, and kingdom service.</li>
+              <li>Support evangelism and outreach through accessible media.</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section section-muted" id="contact">
+        <div class="container">
+          <div class="section-header">
+            <h2>Social & Platform Links</h2>
+            <p>Connect with NLFI and partner ministers across ministry platforms.</p>
+          </div>
+
+          <div class="social-links" id="social-links"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <h3>NLFI Library</h3>
+          <p>
+            A digital discovery hub for sermons, worship resources, discipleship manuals,
+            books, and ministry updates.
+          </p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#top">Home</a></li>
+            <li><a href="#browse">Browse</a></li>
+            <li><a href="#ministers">Ministers</a></li>
+            <li><a href="#events">Events</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:media@nlfi.org">media@nlfi.org</a></li>
+            <li><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+            <li>123 Fellowship Avenue, City, Country</li>
+          </ul>
+        </div>
+      </div>
+      <p class="copyright">© <span id="year"></span> New Life Fellowship International. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
